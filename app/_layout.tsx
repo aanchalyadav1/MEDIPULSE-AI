@@ -218,6 +218,27 @@ export default function RootLayout() {
               title: 'AI Insights',
             }}
           />
+          <Stack.Screen 
+            name="analytics/index" 
+            options={{
+              gestureEnabled: true,
+              title: 'Analytics Dashboard',
+            }}
+          />
+          <Stack.Screen 
+            name="organization/index" 
+            options={{
+              gestureEnabled: true,
+              title: 'Organization Dashboard',
+            }}
+          />
+          <Stack.Screen 
+            name="accessibility/index" 
+            options={{
+              gestureEnabled: true,
+              title: 'Accessibility Settings',
+            }}
+          />
         </Stack>
       </ProtectedRoute>
     </PaperProvider>
